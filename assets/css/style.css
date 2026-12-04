@@ -248,3 +248,11 @@ summary { cursor: pointer; min-height: 32px; padding: 2px 0; font-weight: 600; c
 .blog-footer p { margin: 0 0 10px; max-width: 900px; }
 .blog-footer strong { color: var(--sand); font-weight: 600; }
 .foot-title { font-family: var(--font-display); font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sand); font-size: 17px; }
+
+/* Trailers incorporados */
+.videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+.video { margin: 0; }
+.video-frame { position: relative; aspect-ratio: 16 / 9; max-width: 100%; background: var(--night); }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video figcaption { font-size: 14.5px; }
+.video figcaption strong { color: var(--ink); font-weight: 600; }
