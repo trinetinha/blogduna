@@ -60,7 +60,9 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 400; text-wrap: 
 .date-header { font-family: var(--font-body); font-weight: 600; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-muted); margin: 0 0 14px; }
 
 /* Lista de postagens */
-.post-list { display: grid; gap: 22px; }
+.post-list { display: grid; gap: 10px; }
+.post-list .date-header { margin: 18px 0 0; }
+.post-list .date-header:first-child { margin-top: 0; }
 .post-card { display: grid; grid-template-columns: 220px minmax(0, 1fr); background: var(--paper); border: 1px solid var(--line); }
 .post-card.pinned { border-top: 4px solid var(--spice); }
 .card-thumb { display: block; text-decoration: none; background: var(--night); min-height: 100%; }
